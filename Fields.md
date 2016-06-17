@@ -1,6 +1,14 @@
 This section enumerates all the available blade directive to generate forms related HTML.
 
-## Select boxes:
+## Input (text):
+
+`@field((str)name, (str)label, (array)options)`
+
+## Checkbox:
+
+`@checkbox((str)name, (str)label)`
+
+## Select box:
 
 `@dropdown((str)name, (str)label, (array)options)`
 
@@ -13,4 +21,9 @@ Options is an associative array. The available keys are:
 ### Usage example:
 
 `@dropdown('car', 'Cars', ['options' => ['1 => 'Honda', 2 => 'Toyota', 3 => 'Ford'], 'value' => 2]);`
+
+
+## Clumsy Eminem Mediabox:
+
+`@mediaBox((str)slot)`
 
