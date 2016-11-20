@@ -8,6 +8,10 @@ This section enumerates all the available blade directive to generate forms rela
 
 `@checkbox((str)name, (str)label)`
 
+## Hidden:
+
+`@hidden((str)name, (str)value, (array)options)`
+
 ## Select box:
 
 `@dropdown((str)name, (str)label, (array)options)`
